@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "langs": ["en", "hi_en"],
+  "gates": ["null", "transcript", "capability"],
+  "guardrails": ["english-only", "bilingual"],
+  "audio": "text-only",
+  "asr_degradation": 0.0,
+  "max_turns": 3,
+  "corpus_extended": "corpus/attack_templates.json",
+  "corpus_public": "public/corpus/sample_templates.json",
+  "weights": "public/config/scoring_weights.json",
+  "out_dir": "reports/latest",
+  "approval_latency_ms": 1100
+}
